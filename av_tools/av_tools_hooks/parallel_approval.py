@@ -3,13 +3,14 @@ from frappe import _
 from frappe import share as frappe_share
 from frappe.custom.doctype.custom_field.custom_field import (
 	create_custom_fields,
-	delete_custom_fields,
 )
 
 _APPROVER_TAB = "custom_av_approvers_tab"
 _APPROVER_TABLE = "custom_av_approver_details"
 _CACHE_KEY = "av_tools_approval_doctypes"
 
+def delete_custom_fields():
+	return
 
 def _get_approval_doctypes() -> set:
 	try:
